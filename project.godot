@@ -14,8 +14,14 @@ config/name="Dodge the Creeps (2D): starter project"
 config/description="A 2D game where you dodge little aliens.
 
 This is the starter project for the video version of the tutorial published on the GDQuest YouTube channel."
+run/main_scene="uid://bbmxtren1kxj"
 config/features=PackedStringArray("4.4")
 config/icon="res://icon.png"
+
+[display]
+
+window/size/viewport_width=480
+window/size/viewport_height=720
 
 [input]
 
